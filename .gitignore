@@ -1,34 +1,40 @@
-# Gradle files
-.gradle/
-build/
+# Laravel
+/vendor
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/.env
+/.env.backup
+/.env.*.php
+/.phpunit.result.cache
 
-# Local configuration file (sdk path, etc)
-local.properties
+# IDE
+/.vscode
+/.idea
+*.swp
+*.swo
+*~
+.DS_Store
 
-# Log/OS Files
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+/storage/logs/*
 *.log
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+# Dependencies
+/node_modules
+package-lock.json
+yarn.lock
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+# Build
+/public/js
+/public/css
+/public/mix-manifest.json
 
-# Keystore files
-*.jks
-*.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
+# Testing
+/bootstrap/cache/
+.phpunit.xml
